@@ -1,7 +1,7 @@
 # Terms of Service — Vyro
 **Last Updated:** December 2026
 
-By inviting, authorizing, or using **Vyro** ("the Bot"), you agree to these Terms of Service. If you do not agree, please remove the Bot from your server and revoke its authorization from your Discord account.
+By inviting, authorizing, or using **Vyro**, you agree to these Terms of Service. If you do not agree, please remove the Bot from your server and revoke its authorization from your Discord account.
 
 ## 1. Acceptable Use
 - You must follow Discord's Terms of Service and Community Guidelines while using Vyro.
